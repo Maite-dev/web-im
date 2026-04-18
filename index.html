@@ -1,0 +1,369 @@
+﻿<!DOCTYPE html>
+<html lang="es" class="h-full scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inversiones Medilud C.A - Venta de Insumos Médicos y Medicinas</title>
+    <meta name="description" content="Inversiones Medilud C.A es su empresa confiable para insumos médicos, medicinas y distribución rápida en Venezuela.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/8e98006f77.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="./src/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="inicio" class="bg-[#f4f8fb] text-slate-950">
+
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-xl shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between gap-6">
+            <a href="#" class="flex items-center">
+                <img src="./src/IM-ORIGINAL.webp" alt="Logo Inversiones Medilud" class="h-16 sm:h-20 w-auto">
+            </a>
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-900">
+                <a href="#productos" class="nav-link">Productos</a>
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#clientes" class="nav-link">Sobre Nosotros</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+                <a href="https://wa.me/584248215824" target="_blank" rel="noopener noreferrer" class="btn-primary">Solicitar Cotización</a>
+            </nav>
+            <button id="btn-menu" class="lg:hidden text-slate-900 text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <div id="menu-mobile" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-5 space-y-4">
+            <a href="#productos" class="block text-slate-900 font-medium">Productos</a>
+            <a href="#servicios" class="block text-slate-900 font-medium">Servicios</a>
+            <a href="#clientes" class="block text-slate-900 font-medium">Sobre Nosotros</a>
+            <a href="#contacto" class="block text-slate-900 font-medium">Contacto</a>
+            <a href="#contacto" class="block btn-primary text-center">Solicitar Cotización</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section bg-[#081822]">
+            <img src="./src/hero-banner.webp" alt="Hero banner" class="absolute inset-0 w-full h-full object-cover opacity-90">
+            <div class="absolute inset-0 bg-gradient-to-r from-[#081822]/95 via-[#081822]/75 to-transparent"></div>
+            <div class="relative max-w-7xl mx-auto px-4 py-24 lg:py-32">
+                <div class="max-w-3xl">
+                    <span class="badge-hero">
+                        <span class="badge-dot"></span>
+                        Distribuidor Autorizado de Insumos Médicos
+                    </span>
+                    <h1 class="mt-8 text-5xl sm:text-6xl lg:text-[4.75rem] font-extrabold text-white leading-[0.95] tracking-[-0.03em]">
+                        Insumos Médicos y <span class="text-[#4CD18E]">Medicinas</span> de Alta Calidad
+                    </h1>
+                    <p class="mt-6 max-w-2xl text-base sm:text-lg text-slate-200 leading-8">
+                        Suministramos productos médicos esenciales para hospitales, clínicas y farmacias. Entregas oportunas, precios competitivos y atención personalizada.
+                    </p>
+                    <div class="mt-10 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                        <a href="#productos" class="btn-hero-primary">Ver Catálogo <i class="fas fa-arrow-right ml-2"></i></a>
+                        <a href="#contacto" class="btn-hero-outline">Solicitar Cotización</a>
+                    </div>
+                    <div class="mt-10 grid gap-3 sm:grid-cols-3 text-sm text-slate-200">
+                        <div class="feature-pill"><span class="feature-badge">✓</span> Productos Certificados</div>
+                        <div class="feature-pill"><span class="feature-badge">✓</span> Entregas a Nivel Nacional</div>
+                        <div class="feature-pill"><span class="feature-badge">✓</span> Asesoría Especializada</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 text-center mb-16">
+                <p class="section-label">Nuestros Servicios</p>
+                <h2 class="section-title">Soluciones Completas para el <span class="text-[#0f6d8f]">Sector Salud</span></h2>
+                <p class="section-copy">Ofrecemos una amplia gama de productos médicos y servicios especializados para satisfacer todas las necesidades de instituciones de salud.</p>
+            </div>
+            <div class="max-w-7xl mx-auto px-4 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                <article class="service-card">
+                    <div class="service-icon"><i class="fas fa-flask"></i></div>
+                    <h3>Insumos Médicos</h3>
+                    <p>Equipos, material quirúrgico, instrumental médico y consumibles hospitalarios de primera calidad.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon"><i class="fas fa-capsules"></i></div>
+                    <h3>Medicamentos</h3>
+                    <p>Amplio catálogo de medicinas y productos farmacéuticos para diversas condiciones médicas.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <h3>Distribución Rápida</h3>
+                    <p>Entregas oportunas y eficientes a nivel nacional para mantener siempre abastecido tu inventario.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon"><i class="fas fa-user-md"></i></div>
+                    <h3>Asesoría Experta</h3>
+                    <p>Equipo de profesionales capacitados para ayudarte a elegir los productos adecuados.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="productos" class="py-24 bg-[#edf5fb]">
+            <div class="max-w-7xl mx-auto px-4 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between mb-10">
+                <div>
+                    <p class="section-label">Productos Destacados</p>
+                    <h2 class="section-title">Calidad que <span class="text-[#0f6d8f]">Confía</span></h2>
+                </div>
+            </div>
+            <div class="max-w-7xl mx-auto px-4 grid gap-6 xl:grid-cols-3">
+                <article class="product-card">
+                    <div class="relative overflow-hidden">
+                        <img src="./src/equipo-esterilizacion.webp" alt="Equipos de Esterilización" class="product-image">
+                        <span class="product-tag absolute top-4 left-4 bg-[#0f6d8f]/90 text-white">Alta Demanda</span>
+                    </div>
+                    <div class="product-content">
+                        <h3>Equipos de Esterilización</h3>
+                        <p>Autoclaves y equipos de esterilización de última generación para garantizar la seguridad.</p>
+                        <a href="https://wa.me/584248215824" target="_blank" rel="noopener noreferrer" class="product-link">Más Información <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="relative overflow-hidden">
+                        <img src="./src/suministro-emergencia.webp" alt="Suministros de Emergencia" class="product-image">
+                        <span class="product-tag absolute top-4 left-4 bg-[#14b1d4] text-white">Esencial</span>
+                    </div>
+                    <div class="product-content">
+                        <h3>Suministros de Emergencia</h3>
+                        <p>Kits de emergencia, bolsas de Ambu, máscaras de oxígeno y más para cuidados críticos.</p>
+                        <a href="https://wa.me/584248215824" target="_blank" rel="noopener noreferrer" class="product-link">Más Información <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="relative overflow-hidden">
+                        <img src="./src/farmaceutica.webp" alt="Catálogo Farmacéutico" class="product-image">
+                        <span class="product-tag absolute top-4 left-4 bg-[#f59e0b] text-[#713f03]">Variedad</span>
+                    </div>
+                    <div class="product-content">
+                        <h3>Catálogo Farmacéutico</h3>
+                        <p>Amplia variedad de medicamentos para diferentes condiciones médicas y terapéuticas.</p>
+                        <a href="https://wa.me/584248215824" target="_blank" rel="noopener noreferrer" class="product-link">Más Información <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="py-24 bg-[#0f6d8f] text-white">
+            <div class="max-w-7xl mx-auto px-4 grid gap-12 lg:grid-cols-[1.2fr_0.8fr] items-center">
+                <div>
+                    <p class="text-sm uppercase tracking-[0.32em] text-[#7dd7c7] mb-4">¿Por Qué Elegirnos?</p>
+                    <h2 class="text-4xl font-bold mb-6">Somos tu aliado confiable en el suministro de productos médicos y farmacéuticos.</h2>
+                    <p class="max-w-2xl text-slate-100 leading-relaxed mb-10">Contamos con experiencia, servicio ágil y productos certificados para que tu institución mantenga sus estándares de calidad sin interrupciones.</p>
+                    <a href="#contacto" class="btn-hero-primary btn-hero-primary--light">Contáctanos Hoy</a>
+                </div>
+                <div class="grid gap-6 sm:grid-cols-2">
+                    <div class="stat-card">
+                        <i class="fas fa-users stat-icon"></i>
+                        <span class="stat-title">100+</span>
+                        <p>Clientes Satisfechos</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-box-open stat-icon"></i>
+                        <span class="stat-title">500+</span>
+                        <p>Productos Disponibles</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-clock stat-icon"></i>
+                        <span class="stat-title">24h</span>
+                        <p>Tiempo de Entrega</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-certificate stat-icon"></i>
+                        <span class="stat-title">100%</span>
+                        <p>Productos Certificados</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="clientes" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 grid gap-12 lg:grid-cols-[1.1fr_0.9fr] items-center">
+                <div class="relative overflow-hidden rounded-[32px] shadow-[0_35px_50px_rgba(15,23,42,0.08)]">
+                    <img src="./src/salud.webp" alt="Clientes del sector salud" class="w-full h-full object-cover min-h-[420px]">
+                    <div class="absolute bottom-6 left-6 rounded-3xl bg-white p-5 shadow-xl border border-slate-200">
+                        <p class="text-slate-950 font-semibold">+10 Años de Experiencia</p>
+                    </div>
+                </div>
+                <div>
+                    <p class="section-label">Nuestros Clientes</p>
+                    <h2 class="section-title">Sirviendo al <span class="text-[#0f6d8f]">Sector Salud</span></h2>
+                    <p class="max-w-xl text-slate-600 leading-relaxed mb-10">Trabajamos con una amplia variedad de instituciones y profesionales del sector salud, proporcionando productos de la más alta calidad y un servicio excepcional.</p>
+                    <div class="grid gap-4 sm:grid-cols-2">
+                        <div class="client-pill"><i class="fas fa-hospital"></i> Hospitales</div>
+                        <div class="client-pill"><i class="fas fa-clinic-medical"></i> Clínicas</div>
+                        <div class="client-pill"><i class="fas fa-prescription-bottle-alt"></i> Farmacias</div>
+                        <div class="client-pill"><i class="fas fa-user-md"></i> Profesionales</div>
+                    </div>
+                    <a href="#" class="inline-flex items-center gap-2 mt-8 text-[#0f6d8f] font-semibold hover:underline">Conoce Más de Nuestros Clientes <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-section py-20 bg-[#f8fbff]">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="flex flex-col items-center text-center px-4 py-8">
+                    <p class="text-base font-medium text-slate-600">Preguntas Frecuentes</p>
+                    <h2 class="text-3xl md:text-4xl font-semibold mt-2">Resolvemos tus dudas más comunes</h2>
+                    <p class="text-sm text-slate-500 mt-4 max-w-sm">
+                        Aquí respondemos las consultas más habituales sobre nuestros insumos médicos, envíos y procesos de cotización para que tomes decisiones con confianza.
+                    </p>
+                    <div id="faqContainer" class="max-w-xl w-full mt-6"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-24 bg-[#071d2b] text-white">
+            <div class="max-w-7xl mx-auto px-4 grid gap-12 lg:grid-cols-[1.05fr_0.95fr] items-center">
+                <div>
+                    <p class="text-sm uppercase tracking-[0.32em] text-[#4cd18e] mb-4">¿Listo para empezar?</p>
+                    <h2 class="text-4xl font-bold mb-6">Solicita Tu <span class="text-[#4cd18e]">Cotización</span> Hoy</h2>
+                    <p class="max-w-xl text-slate-300 leading-relaxed mb-10">Contáctanos para obtener información detallada sobre nuestros productos, precios y opciones de entrega. Nuestro equipo está listo para ayudarte.</p>
+                    <div class="space-y-5 text-slate-300">
+                        <div class="contact-item"><i class="fas fa-map-marker-alt"></i> Calle La Línea, Casa Nº 110, Sector Bella Vista, Puerto La Cruz, Edo. Anzoátegui, ZP 6023</div>
+                        <div class="contact-item"><i class="fas fa-phone-alt"></i> (0218) 282.70.51 / 0424 821.58.24 / 0412 832.30.67</div>
+                        <div class="contact-item"><i class="fas fa-envelope"></i> inversionesmedilud@gmail.com / pedidosinvermedilud@gmail.com</div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-[32px] p-8 shadow-[0_30px_50px_rgba(15,23,42,0.12)]">
+                    <form id="contact-form" class="space-y-5">
+                        <input type="text" name="name" placeholder="Nombre Completo" required class="input-field">
+                        <input type="email" name="email" placeholder="Correo Electrónico" required class="input-field">
+                        <input type="tel" name="phone" placeholder="Teléfono" class="input-field">
+                        <textarea name="message" placeholder="¿Qué productos necesitas?" rows="5" class="input-field resize-none"></textarea>
+                        <button type="submit" class="w-full btn-form">Enviar Solicitud</button>
+                        <p class="text-xs text-slate-500">Nos pondremos en contacto contigo en menos de 24 horas.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <a href="https://wa.me/584248215824" target="_blank" rel="noopener noreferrer" class="whatsapp-button" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        const faqsData = [
+            {
+                question: '¿Cómo solicito una cotización?',
+                answer: 'Haz clic en el botón «Solicitar Cotización» o completa el formulario de contacto con tus datos y requerimientos. Nuestro equipo te responderá en menos de 24 horas.'
+            },
+            {
+                question: '¿Realizan envíos a nivel nacional?',
+                answer: 'Sí, ofrecemos entrega a nivel nacional en Venezuela, con opciones rápidas y seguras para hospitales, clínicas y farmacias.'
+            },
+            {
+                question: '¿Tienen stock disponible constantemente?',
+                answer: 'Gestionamos inventario activo y te informamos de inmediato si algún producto requiere reserva previa.'
+            },
+            {
+                question: '¿Trabajan con instituciones del sector salud?',
+                answer: 'Contamos con más de 10 años de experiencia suministrando productos a hospitales, clínicas, farmacias y centros médicos en todo el país.'
+            },
+            {
+                question: '¿Los productos tienen certificación?',
+                answer: 'Todos nuestros insumos y medicamentos cuentan con certificación y cumplen con los estándares de calidad requeridos para el sector salud.'
+            },
+            
+        ];
+
+        const faqContainer = document.getElementById('faqContainer');
+
+        faqContainer.innerHTML = faqsData.map((faq, index) => `
+            <div class="faq-item w-full" data-index="${index}">
+                <div class="faq-header flex items-center justify-between w-full cursor-pointer bg-white border border-slate-200 p-4 rounded-2xl transition-all duration-300 shadow-sm">
+                    <h3 class="text-base font-semibold text-slate-900">${faq.question}</h3>
+                    <svg class="faq-icon transition-transform duration-300" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 8.5L10 13.5L15 8.5" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="faq-answer overflow-hidden max-h-0 opacity-0 transition-all duration-300 ease-in-out">
+                    <p class="px-4 text-sm text-slate-500 leading-7">${faq.answer}</p>
+                </div>
+            </div>
+        `).join('');
+
+        faqContainer.querySelectorAll('.faq-header').forEach((header, index) => {
+            header.addEventListener('click', () => {
+                const item = header.closest('.faq-item');
+                const answer = item.querySelector('.faq-answer');
+                const icon = header.querySelector('.faq-icon');
+                const isOpen = answer.classList.contains('open');
+
+                faqContainer.querySelectorAll('.faq-answer').forEach((el) => {
+                    el.classList.remove('open');
+                    el.style.maxHeight = '0';
+                    el.style.opacity = '0';
+                });
+                faqContainer.querySelectorAll('.faq-icon').forEach((el) => el.classList.remove('open'));
+
+                if (!isOpen) {
+                    answer.classList.add('open');
+                    answer.style.maxHeight = answer.scrollHeight + 40 + 'px';
+                    answer.style.opacity = '1';
+                    icon.classList.add('open');
+                }
+            });
+        });
+    </script>
+
+    <footer class="bg-[#0b1117] text-slate-300 py-20">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8 grid gap-12 lg:grid-cols-[1.6fr_0.9fr_0.9fr_1fr]">
+            <div>
+                <img src="./src/im-blanca-rif.webp" alt="Logo Inversiones Medilud" class="h-14.01 mb-6 object-contain">
+                <p class="max-w-sm text-slate-300 leading-relaxed mb-6">Tu socio confiable en suministros médicos y farmacéuticos de alta calidad para el sector salud.</p>
+                <div class="flex items-center gap-3">
+                    <a aria-label="Twitter" class="inline-flex items-center justify-center h-11 w-11 rounded-2xl bg-white/10 text-white transition hover:bg-white/20"><i class="fab fa-twitter"></i></a>
+                    <a aria-label="LinkedIn" class="inline-flex items-center justify-center h-11 w-11 rounded-2xl bg-white/10 text-white transition hover:bg-white/20"><i class="fab fa-linkedin"></i></a>
+                    <a aria-label="Facebook" class="inline-flex items-center justify-center h-11 w-11 rounded-2xl bg-white/10 text-white transition hover:bg-white/20"><i class="fab fa-facebook"></i></a>
+                    <a aria-label="Instagram" class="inline-flex items-center justify-center h-11 w-11 rounded-2xl bg-white/10 text-white transition hover:bg-white/20"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div>
+                <p class="font-semibold text-white mb-6">Enlaces Rápidos</p>
+                <ul class="space-y-4 text-slate-400">
+                    <li><a href="#inicio" class="footer-link">Inicio</a></li>
+                    <li><a href="#productos" class="footer-link">Productos</a></li>
+                    <li><a href="#servicios" class="footer-link">Servicios</a></li>
+                    <li><a href="#clientes" class="footer-link">Sobre Nosotros</a></li>
+                    <li><a href="#contacto" class="footer-link">Contacto</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="font-semibold text-white mb-6">Productos</p>
+                <ul class="space-y-4 text-slate-400">
+                    <li><a href="#productos" class="footer-link">Insumos Médicos</a></li>
+                    <li><a href="#productos" class="footer-link">Medicinas</a></li>
+                    <li><a href="#contacto" class="footer-link">Cotizaciones</a></li>
+                    <li><a href="#clientes" class="footer-link">Nuestros Clientes</a></li>
+                    <li><a href="#faq" class="footer-link">Preguntas Frecuentes</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="font-semibold text-white mb-6">Contacto</p>
+                <ul class="space-y-4 text-slate-400">
+                    <li class="flex items-center gap-3"><i class="fas fa-map-marker-alt text-[#4cd18e]"></i> Calle La Línea, Casa Nº 110, Sector Bella Vista, Puerto La Cruz, Edo. Anzoátegui, ZP 6023</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-phone-alt text-[#4cd18e]"></i> (0218) 282.70.51</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-phone-alt text-[#4cd18e]"></i> 0414 827.84.95</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-phone-alt text-[#4cd18e]"></i> 0412 698.72.61</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-envelope text-[#4cd18e]"></i> inversionesmedilud@gmail.com</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-envelope text-[#4cd18e]"></i> pedidosinvermedilud@gmail.com</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-clock text-[#4cd18e]"></i> Lun - Vie: 8:00 - 17:00</li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 lg:px-8 mt-12 border-t border-slate-800 pt-6 text-sm text-slate-500">
+            <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+                <span>© 2026 Inversiones Medilud C.A. Todos los derechos reservados.</span>
+                <span class="text-slate-400">Desarrollado por <a href="https://mairilyrojas.netlify.app/" target="_blank" rel="noopener noreferrer" class="footer-credit-link">Ing. Mairily Rojas</a></span>
+                <div class="flex flex-wrap items-center gap-6 text-slate-400">
+                    <a href="#" class="footer-link">Políticas de Privacidad</a>
+                    <a href="#" class="footer-link">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
